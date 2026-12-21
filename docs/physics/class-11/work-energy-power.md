@@ -569,5 +569,3 @@ $$P = \frac{dK}{dt} = \frac{1}{2}\left(\frac{dm}{dt}\right)v^2 = \frac{1}{2}(\rh
 **Answer: (C)**
 :::
 ```[cite: 21]
-
-Paste that over your existing `docs/physics/class-11/work-energy-power.md`, commit, and push—GitHub Actions will rebuild automatically.
