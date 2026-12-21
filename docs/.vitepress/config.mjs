@@ -18,7 +18,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Physics', link: '/physics/work-energy-power' },
+      { text: 'Physics', link: '/physics/class-11/work-energy-power' },
       { text: 'Chemistry', link: '/chemistry/class-11/some-basic-concepts' },
       { text: 'Maths', link: '/maths/class-11/sets' }
     ],
@@ -33,7 +33,7 @@ export default defineConfig({
           { text: '2. Motion in a Straight Line', link: '/physics/class-11/motion-in-a-straight-line' },
           { text: '3. Motion in a Plane', link: '/physics/class-11/motion-in-a-plane' },
           { text: '4. Laws of Motion', link: '/physics/class-11/laws-of-motion' },
-          { text: '5. Work, Energy & Power', link: '/physics/work-energy-power' },
+          { text: '5. Work, Energy & Power', link: '/physics/class-11/work-energy-power' },
           { text: '6. System of Particles & Rotational Motion', link: '/physics/class-11/rotational-motion' },
           { text: '7. Gravitation', link: '/physics/class-11/gravitation' },
           { text: '8. Mechanical Properties of Solids', link: '/physics/class-11/mechanical-properties-of-solids' },
