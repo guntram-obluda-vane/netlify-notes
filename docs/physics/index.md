@@ -2,14 +2,14 @@
 layout: home
 
 hero:
-  name: Physics
-  text: Choose a Class
+  name: "Physics"
+  text: "Select your class"
 
 features:
   - title: Class XI
-    details: School notes + derivations, NCERT solutions, JEE Main notes & questions.
+    details: Mechanics, Work Energy Power, Rotation, Thermodynamics & more.
     link: /physics/class-11/
   - title: Class XII
-    details: School notes + derivations, NCERT solutions, JEE Main notes & questions.
+    details: Electrostatics, Current Electricity, Magnetism, Optics & Modern Physics.
     link: /physics/class-12/
 ---
