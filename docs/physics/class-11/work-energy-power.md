@@ -13,7 +13,7 @@
 $$W = \lim_{\Delta x \to 0} \sum_{x_i}^{x_f} F(x)\,\Delta x = \int_{x_i}^{x_f} F(x)\,dx$$
 In three dimensions, $W = \int_{\vec{r}_i}^{\vec{r}_f} \vec{F}\cdot d\vec{r}$. Graphically, the **area under the force–displacement ($F$–$x$) curve** gives the work done (areas above the $x$-axis are positive, and areas below are negative).
 
-![Work done as signed area under the F-x curve](../../public/images/wep/fx-area.png)
+![Work done as signed area under the F-x curve](../../../public/images/wep/fx-area.png)
 *Figure 1: Signed area under the $F$–$x$ curve from $x_i$ to $x_f$. The region above the axis ($x_i$ to $x_0$) is positive work ($+W$), and the region below ($x_0$ to $x_f$) is negative work ($-W$).*
 
 **Kinetic Energy:** The energy possessed by a body by virtue of its motion is called its kinetic energy. For an object of mass $m$ moving with velocity $\vec{v}$, it is defined as:
@@ -81,7 +81,7 @@ Power is a **scalar** quantity with dimensions $[ML^2T^{-3}]$ and SI unit **watt
 * Along the $y$-axis: $0 = m_1 v_1\sin\theta_1 - m_2 v_2\sin\theta_2$.
 For an **elastic** collision, $\frac{1}{2}m_1 u_1^2 = \frac{1}{2}m_1 v_1^2 + \frac{1}{2}m_2 v_2^2$. In the special case of an oblique elastic collision between two **equal masses** ($m_1 = m_2$) with one initially at rest, squaring and adding the momentum equations together with energy conservation shows that $\theta_1 + \theta_2 = 90^\circ$ (the two spheres always scatter at right angles to each other).
 
-![2D oblique elastic collision of two equal masses scattering at 90 degrees](../../public/images/wep/oblique-collision.png)
+![2D oblique elastic collision of two equal masses scattering at 90 degrees](../../../public/images/wep/oblique-collision.png)
 *Figure 2: Oblique elastic collision of two equal-mass spheres with one initially at rest; they scatter at right angles ($\theta_1 + \theta_2 = 90^\circ$).*
 
 ## short notes
@@ -219,7 +219,7 @@ $$\frac{1}{2}m(5gR) = \frac{1}{2}mv_C^2 + mgR \implies v_C = \sqrt{3gR}$$
 At the lowest point $A$, tension acts upward and weight downward, so $T_A - mg = \frac{mu^2}{R}$. Subtracting the top tension equation $T_B + mg = \frac{mv_B^2}{R}$ and using $u^2 - v_B^2 = 4gR$ gives:
 $$T_A - T_B = 2mg + \frac{m(u^2 - v_B^2)}{R} = 2mg + 4mg = 6mg$$
 
-![Vertical circular motion free-body diagram](../../public/images/wep/vertical-circle.png)
+![Vertical circular motion free-body diagram](../../../public/images/wep/vertical-circle.png)
 *Figure 3: Free-body diagram for a mass $m$ on a light string of length $R$ at the bottom, horizontal, and top points.*
 
 ## ncert solutions
@@ -285,7 +285,7 @@ $$T_A - T_B = 2mg + \frac{m(u^2 - v_B^2)}{R} = 2mg + 4mg = 6mg$$
 
 * **Q5.3 (Which potential energy curves cannot represent total energy $E$?):** A particle cannot exist in any region where $U(x) > E$, because that would make kinetic energy $K = E - U(x) < 0$, which is impossible. Thus: (a) impossible for $x > a$; (b) impossible everywhere since $U(x) > E$ for all $x$; (c) possible only for $a < x < b$; (d) possible only for $-b/2 < x < -a/2$ and $a/2 < x < b/2$.
 
-![Four potential energy curves compared against total energy E](../../public/images/wep/ncert-q5-3-curves.png)
+![Four potential energy curves compared against total energy E](../../../public/images/wep/ncert-q5-3-curves.png)
 *Figure 4: NCERT Q5.3 potential energy curves (a)–(d) plotted against total energy $E$.*
 
 * **Q5.4:** Total energy of a particle in a 1D force field is $E = 1\text{ J}$ with potential energy $U(x) = \frac{1}{2}kx^2$ ($k = 0.5\text{ N/m}$). Show it turns back at $x = \pm 2\text{ m}$.
@@ -395,14 +395,14 @@ $$T_A - T_B = 2mg + \frac{m(u^2 - v_B^2)}{R} = 2mg + 4mg = 6mg$$
 * **Forbidden region:** Where $U(x) > E$ (total energy line), $K < 0$ is impossible. **Turning points** occur where $U(x) = E$ ($v = 0$).
 * **Standard JEE potential:** $U(r) = \frac{a}{r^2} - \frac{b}{r}$ has equilibrium at $r_0 = \frac{2a}{b}$, with $U_{\min} = -\frac{b^2}{4a}$ (stable).
 
-![Potential energy U(x) curve with equilibrium points and turning points](../../public/images/wep/ux-equilibrium.png)
+![Potential energy U(x) curve with equilibrium points and turning points](../../../public/images/wep/ux-equilibrium.png)
 *Figure 5: $U(x)$ curve marking stable, unstable, and neutral equilibrium positions along with turning points and forbidden regions for total energy $E$.*
 
 **Spring Systems (JEE High-Yield Patterns):**
 * **Slowly lowering a block of mass $m$** on a vertical spring: equilibrium extension is $x_0 = \frac{mg}{k}$.
 * **Suddenly releasing a block of mass $m$** from the natural length of a vertical spring: maximum extension is **$x_{\max} = \frac{2mg}{k}$** (twice the equilibrium extension, because $mgx_{\max} = \frac{1}{2}kx_{\max}^2$).
 
-![Vertical spring-block system comparing natural length, equilibrium, and max extension](../../public/images/wep/spring-extension.png)
+![Vertical spring-block system comparing natural length, equilibrium, and max extension](../../../public/images/wep/spring-extension.png)
 *Figure 6: Vertical spring at natural length ($x = 0$), equilibrium when slowly lowered ($x_0 = mg/k$), and max extension when suddenly released ($x_{\max} = 2mg/k$).*
 
 * **Two-block spring system on a smooth floor:** If blocks $m_1, m_2$ move with velocities $u_1, u_2$, at **maximum compression or extension**, both move with the common velocity of the center of mass $v_{\text{cm}} = \frac{m_1 u_1 + m_2 u_2}{m_1 + m_2}$, and:
@@ -418,7 +418,7 @@ $$T_A - T_B = 2mg + \frac{m(u^2 - v_B^2)}{R} = 2mg + 4mg = 6mg$$
 * **Massless rod / circular tube:** $u_{\text{bottom}} \ge \sqrt{4gR}$ is enough to complete the circle ($v_{\text{top}} = 0$).
 * **Block sliding off a smooth fixed sphere of radius $R$ from the top:** Loses contact at angle $\theta$ from top vertical where $\cos\theta = \frac{2}{3}$ (height $h = \frac{2}{3}R$ from center, drop $\Delta h = \frac{R}{3}$). If given initial speed $u$ at the top, $\cos\theta = \frac{2}{3} + \frac{u^2}{3gR}$.
 
-![Block sliding off a smooth fixed sphere showing point of contact loss](../../public/images/wep/sphere-sliding.png)
+![Block sliding off a smooth fixed sphere showing point of contact loss](../../../public/images/wep/sphere-sliding.png)
 *Figure 7: Block sliding from rest at the top of a smooth fixed sphere loses contact at $\cos\theta = 2/3$ ($h = 2R/3$, vertical drop $R/3$).*
 
 **Power & Variable-Mass / Fluid Systems:**
@@ -497,7 +497,7 @@ Checking stability: $\frac{d^2U}{dr^2} = \frac{6a}{r^4} - \frac{2b}{r^3}$. At $r
 (A) $\sqrt{2gL(\sin\theta - \mu\cos\theta)}$ &emsp; (B) $\sqrt{2gL(\sin\theta + \mu\cos\theta)}$ &emsp; (C) $\sqrt{2gL\sin\theta}$ &emsp; (D) $\sqrt{gL(\sin\theta - \mu\cos\theta)}$
 
 ::: details Show Solution
-![Free-body diagram of a block sliding down a rough incline](../../public/images/wep/q5-incline-fbd.png)
+![Free-body diagram of a block sliding down a rough incline](../../../public/images/wep/q5-incline-fbd.png)
 
 Applying the work–energy theorem from top to bottom:
 $$W_{\text{gravity}} + W_{\text{friction}} = \Delta K$$
@@ -522,7 +522,7 @@ Therefore, $T_{\text{bottom}} - T_{\text{top}} = 6mg - 0 = \mathbf{6mg}$.
 (A) $v\sqrt{\frac{m}{k}}$ &emsp; (B) $v\sqrt{\frac{m}{2k}}$ &emsp; (C) $v\sqrt{\frac{2m}{k}}$ &emsp; (D) $\frac{v}{2}\sqrt{\frac{m}{k}}$
 
 ::: details Show Solution
-![Spring-block collision before impact and at maximum compression](../../public/images/wep/q7-spring-collision.png)
+![Spring-block collision before impact and at maximum compression](../../../public/images/wep/q7-spring-collision.png)
 
 At maximum compression, both blocks move with the same common velocity $v_c$. By momentum conservation:
 $$mv = (m + m)v_c \implies v_c = \frac{v}{2}$$
@@ -549,7 +549,7 @@ $$\frac{v_1}{v_2} = \mathbf{\frac{1-e}{1+e}}$$
 (A) $h_0\left(\frac{1+e}{1-e}\right)$ &emsp; (B) $h_0\left(\frac{1+e^2}{1-e^2}\right)$ &emsp; (C) $h_0\left(\frac{1-e^2}{1+e^2}\right)$ &emsp; (D) $\frac{2h_0}{1-e^2}$
 
 ::: details Show Solution
-![Repeated bounces of a ball showing decreasing peak heights](../../public/images/wep/q9-bouncing-ball.png)
+![Repeated bounces of a ball showing decreasing peak heights](../../../public/images/wep/q9-bouncing-ball.png)
 
 After the $n^{\text{th}}$ bounce, the ball rebounds to height $h_n = e^{2n}h_0$. The total distance travelled is:
 $$D = h_0 + 2h_1 + 2h_2 + 2h_3 + \dots = h_0 + 2h_0(e^2 + e^4 + e^6 + \dots)$$
