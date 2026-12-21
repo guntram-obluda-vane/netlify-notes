@@ -30,7 +30,7 @@ function makeSubjectSidebar(subject, slug) {
 }
 
 export default defineConfig({
-  base: '/YOUR-REPO-NAME/', // <-- replace with your exact repo name (keep both slashes)
+  base: '/netlify-notes/', // <-- replace with your exact repo name (keep both slashes)
   title: 'PCM Notes',
   description: 'Class XI & XII notes, derivations, NCERT solutions, and JEE Main material.',
   markdown: {
