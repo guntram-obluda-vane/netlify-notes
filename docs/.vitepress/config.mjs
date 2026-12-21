@@ -1,56 +1,23 @@
 import { defineConfig } from 'vitepress'
 
-function makeSubjectSidebar(subject, slug) {
-  return [
-    {
-      text: `${subject} — Class XI`,
-      collapsed: false,
-      items: [
-        { text: 'Overview', link: `/${slug}/class-11/` },
-        { text: 'School Level Notes + Derivations', link: `/${slug}/class-11/school-notes/` },
-        { text: 'Derivations', link: `/${slug}/class-11/derivations/` },
-        { text: 'NCERT Solutions', link: `/${slug}/class-11/ncert-solutions/` },
-        { text: 'JEE Main Notes', link: `/${slug}/class-11/jee-main-notes/` },
-        { text: 'JEE Main Questions', link: `/${slug}/class-11/jee-main-questions/` }
-      ]
-    },
-    {
-      text: `${subject} — Class XII`,
-      collapsed: true,
-      items: [
-        { text: 'Overview', link: `/${slug}/class-12/` },
-        { text: 'School Level Notes + Derivations', link: `/${slug}/class-12/school-notes/` },
-        { text: 'Derivations', link: `/${slug}/class-12/derivations/` },
-        { text: 'NCERT Solutions', link: `/${slug}/class-12/ncert-solutions/` },
-        { text: 'JEE Main Notes', link: `/${slug}/class-12/jee-main-notes/` },
-        { text: 'JEE Main Questions', link: `/${slug}/class-12/jee-main-questions/` }
-      ]
-    }
-  ]
-}
-
 export default defineConfig({
-  base: '/netlify-notes/', // <-- replace with your exact repo name (keep both slashes)
-  title: 'PCM Notes',
-  description: 'Class XI & XII notes, derivations, NCERT solutions, and JEE Main material.',
+  base: '/netlify-notes/',
+  title: ' ',
   markdown: {
-    math: true // Built-in KaTeX math rendering
+    math: true
   },
   themeConfig: {
-    search: { provider: 'local' },
-    nav: [
-      { text: 'Physics', link: '/physics/' },
-      { text: 'Chemistry', link: '/chemistry/' },
-      { text: 'Maths', link: '/maths/' }
-    ],
-    sidebar: {
-      '/physics/': makeSubjectSidebar('Physics', 'physics'),
-      '/chemistry/': makeSubjectSidebar('Chemistry', 'chemistry'),
-      '/maths/': makeSubjectSidebar('Maths', 'maths')
-    },
-    outline: {
-      level: [2, 3],
-      label: 'On this page'
-    }
+    siteTitle: false,
+    nav: [],
+    outline: false,
+    search: false,
+    sidebar: [
+      { text: '1. school level notes + derivations', link: '/#school-level-notes-derivations' },
+      { text: '2. short notes', link: '/#short-notes' },
+      { text: '3. derivations one shot', link: '/#derivations-one-shot' },
+      { text: '4. ncert solutions', link: '/#ncert-solutions' },
+      { text: '5. jee mains notes', link: '/#jee-mains-notes' },
+      { text: '6. jee mains questions', link: '/#jee-mains-questions' }
+    ]
   }
 })
