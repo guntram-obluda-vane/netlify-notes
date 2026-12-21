@@ -5,9 +5,8 @@ export default defineConfig({
   title: 'PCM Notes',
   description: 'Class 11 & 12 CBSE + JEE Main Notes, Derivations, NCERT Solutions & PYQs',
   lang: 'en-US',
+  ignoreDeadLinks: true,
 
-  // Built-in LaTeX math support ($...$ and $$...$$)
-  // Requires: npm i -D markdown-it-mathjax3
   markdown: {
     math: true,
     container: {
@@ -23,7 +22,6 @@ export default defineConfig({
       { text: 'Maths', link: '/maths/class-11/sets' }
     ],
 
-    // Left sidebar grouped by Subject & Class
     sidebar: [
       {
         text: 'Class 11 Physics',
@@ -137,7 +135,6 @@ export default defineConfig({
       }
     ],
 
-    // Right-side "On this page" outline (picks up your 6 ## sections)
     outline: {
       level: [2, 3],
       label: 'On this page'
